@@ -1,29 +1,19 @@
-LeetCode Solutions
+# LeetCode Solutions
 
-My daily LeetCode problem-solving journey, where I practice Data Structures and Algorithms and improve my problem-solving skills.
+My daily LeetCode problem-solving journey.
 
-Languages
-Java
-Topics Covered
-Arrays
-Strings
-Hashing
-Two Pointers
-Sliding Window
-Binary Search
-Linked Lists
-Stacks & Queues
-Trees
-Graphs
-Dynamic Programming
-Greedy Algorithms
-Goals
-Solve LeetCode problems consistently.
-Understand different approaches to each problem.
-Improve time and space complexity.
-Maintain a record of my daily progress.
-Progress
+## Languages
+- Java
 
-Continuously updating this repository as I solve more problems.
+## Goals
+- Solve LeetCode problems daily.
+- Improve problem-solving skills.
+- Understand brute force and optimised approaches.
+- Analyse time and space complexity.
+- Track my DSA progress.
 
-Consistency is the key to improvement!
+## Progress
+Continuously updating this repository with my solutions.
+
+---
+*Consistency is the key to improvement!*
