@@ -1,6 +1,6 @@
 # 🚀 LeetCode – Problem Solving & DSA
 
-Welcome to my **LeetCode Solutions Repository!**
+Welcome to my **LeetCode Repository!**
 
 This repository contains my solutions to Data Structures and Algorithms problems, implemented primarily in **Java**.
 
@@ -32,7 +32,7 @@ My goal is to strengthen my problem-solving skills, develop efficient algorithms
 
 ## 📊 LeetCode Statistics
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Guna-garan?theme=dark&font=Baloo&ext=heatmap)
+![LeetCode Stats](https://leetcard.jacoblin.cool/Gunagaran-S-K?theme=dark&font=Baloo&ext=heatmap)
 
 ## 💻 Languages Used
 
@@ -52,7 +52,7 @@ My goal is to strengthen my problem-solving skills, develop efficient algorithms
 ## 🔗 Connect
 
 - **GitHub:** [Guna-garan](https://github.com/Guna-garan)
-- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/Guna-garan/)
+- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/Gunagaran-S-K/)
 
 ---
 
